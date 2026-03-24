@@ -1,0 +1,118 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.container {
+  width: 420px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+/* Inputs */
+input {
+  width: calc(100% - 20px);
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #00b4d8;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0,180,216,0.4);
+}
+
+/* Buttons */
+button {
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #00b4d8, #0077b6);
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+/* Expense item */
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  margin-top: 8px;
+  background: #f1faff;
+  border-left: 5px solid #00b4d8;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.expense-item:hover {
+  background: #e0f4ff;
+}
+
+/* Dashboard */
+.dashboard {
+  margin-top: 25px;
+  padding: 18px;
+  background: linear-gradient(135deg, #caf0f8, #ade8f4);
+  border-radius: 15px;
+  text-align: center;
+  color: #023e8a;
+  font-weight: 500;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Table cells */
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+/* Header */
+th {
+  background: linear-gradient(135deg, #0077b6, #023e8a);
+  color: white;
+  font-weight: 600;
+}
+
+/* Rows */
+tr:nth-child(even) {
+  background-color: #f0fbff;
+}
+
+tr:hover {
+  background-color: #d6f4ff;
+}
+
+/* Delete button */
+td button {
+  background: linear-gradient(135deg, #ff6b6b, #d00000);
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+td button:hover {
+  background: linear-gradient(135deg, #d00000, #9d0208);
+}
